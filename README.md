@@ -128,7 +128,7 @@ Technologies: System Analysis, MySQL
 ## 📫 Connect With Me
 
 - LinkedIn: www.linkedin.com/in/nurulfarhana-mohd-azhar-ab979a2ab
-- GitHub: https://github.com/farhana219
+- GitHub: https://farhana219.github.io/
 
 ---
 
